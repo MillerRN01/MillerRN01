@@ -1,10 +1,12 @@
-# Hector Müller Martins
+<p align="center">
+  <a href="https://millerrn01.github.io"><img src="https://img.shields.io/badge/🌐_Portfólio-Hector_Müller_Martins-124E4A?style=for-the-badge&logoColor=white" alt="Acessar portfólio"></a>
+  <a href="https://github.com/MillerRN01"><img src="https://img.shields.io/badge/GitHub-MillerRN01-17496D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/hector-m%C3%BCller-martins-637a5a287/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-Estudante de **Análise e Desenvolvimento de Sistemas** focado em Python, desenvolvimento de APIs, dados, qualidade de software e inteligência artificial.
+# Olá, eu sou Hector Müller Martins 👋
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-MillerRN01.github.io-111827?style=flat-square&logo=githubpages&logoColor=75A7FF)](https://millerrn01.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hector-m%C3%BCller-martins-637a5a287/)
-[![GitHub](https://img.shields.io/badge/GitHub-MillerRN01-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MillerRN01)
+Estudante de **Análise e Desenvolvimento de Sistemas**, interessado em desenvolvimento de software, dados, qualidade de software e inteligência artificial.
 
 ## Tecnologias
 
@@ -23,14 +25,17 @@ Estudante de **Análise e Desenvolvimento de Sistemas** focado em Python, desenv
 - [Testes Automatizados](https://github.com/MillerRN01/testes-automatizados) — plataforma de testes com TestKit e pytest.
 - [Realidade Virtual para Jogos](https://github.com/MillerRN01/Realidade-Virtual-para-Jogos) — estudo sobre realidade virtual aplicada a jogos.
 
-## Em andamento
+### 🚧 Projeto em andamento
 
-- [Agent Mentor](https://github.com/MillerRN01/agent-mentor) — projeto em Python voltado ao apoio e orientação de agentes de IA.
+- **[Agent Mentor](https://github.com/MillerRN01/agent-mentor)** — projeto em Python voltado ao apoio e orientação de agentes de inteligência artificial.
 
-## Contribuições no GitHub
+## Objetivos
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MillerRN01&hide_border=true&background=0D0F12&ring=75A7FF&fire=75A7FF&currStreakLabel=E9EDF2&sideLabels=9AA3AF&dates=68707C" alt="Sequência de contribuições">
-</p>
+- Evoluir em Python e desenvolvimento de APIs.
+- Criar aplicações completas e bem documentadas.
+- Aprimorar testes automatizados e boas práticas de qualidade.
+- Buscar uma oportunidade profissional na área de tecnologia.
+
+<p align="center"><a href="https://millerrn01.github.io"><strong>Conheça meu portfólio completo →</strong></a></p>
 
 > Cada linha de código é uma nova possibilidade de criar algo que antes não existia.
